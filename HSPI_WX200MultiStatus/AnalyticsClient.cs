@@ -9,10 +9,20 @@ using System.Reflection;
 using System.Text;
 using System.Threading.Tasks;
 using HomeSeer.PluginSdk;
-using HomeSeer.PluginSdk.Logging;
 using Newtonsoft.Json;
+using HomeSeer.PluginSdk.Logging;
 
+<<<<<<< Updated upstream
 namespace HSPI_WX200MultiStatus;
+=======
+namespace HSPI_WX200MultiStatus
+{
+    public class AnalyticsClient {
+		private const string ReportUrl = "https://hsstats.doctormckay.com/report.php";
+		private const string ErrorReportUrl = "https://hsstats.doctormckay.com/error.php";
+		private const string DebugReportUrl = "https://hsstats.doctormckay.com/debug_report.php";
+		private const string GlobalIniFilename = "DrMcKayGlobal.ini";
+>>>>>>> Stashed changes
 
 public class AnalyticsClient {
 	private const string REPORT_URL = "https://hsstats.doctormckay.com/report.php";

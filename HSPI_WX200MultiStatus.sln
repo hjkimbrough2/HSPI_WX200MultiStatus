@@ -1,5 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HSPI_WX200MultiStatus", "HSPI_WX200MultiStatus\HSPI_WX200MultiStatus.csproj", "{DC9BE8E9-B209-4006-A6EA-CA4A70B554DF}"
 EndProject
 Global
@@ -12,5 +15,11 @@ Global
 		{DC9BE8E9-B209-4006-A6EA-CA4A70B554DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DC9BE8E9-B209-4006-A6EA-CA4A70B554DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DC9BE8E9-B209-4006-A6EA-CA4A70B554DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {11FFA88E-95C9-44AE-96E9-63316A579541}
 	EndGlobalSection
 EndGlobal
